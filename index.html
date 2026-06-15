@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almanaque da Copa do Mundo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>🏆 Almanaque da Copa</h1>
+            <p>Histórias, recordes e curiosidades do maior espetáculo da Terra</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Seção de Seleção de Curiosidades -->
+        <section class="curiosidades-section">
+            <h2>Escolha um tema para explorar:</h2>
+            <div class="tabs">
+                <button class="tab-btn active" onclick="mudarAba('pele')">O Rei Pelé</button>
+                <button class="tab-btn" onclick="mudarAba('gols')">Maior Artilheiro</button>
+                <button class="tab-btn" onclick="mudarAba('curioso')">Fatos Inusitados</button>
+            </div>
+
+            <div id="conteudo-curiosidade" class="conteudo-box">
+                <!-- O conteúdo vai mudar dinamicamente via JavaScript -->
+                <h3>Pelé, o Rei Eterno</h3>
+                <p>Edson Arantes do Nascimento é o único jogador na história do futebol a vencer <strong>três Copas do Mundo</strong> como jogador (1958, 1962 e 1970). Ele estreou com apenas 17 anos na Suécia, encantando o mundo.</p>
+            </div>
+        </section>
+
+        <!-- Seção Estática de Países e Culturas -->
+        <section class="cultura-section">
+            <h2>Cultura & Países: A Festa das Torcidas</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Brasil 🇧🇷</h3>
+                    <p>O único pentacampeão e o único país a participar de todas as edições. A torcida brasileira é famosa por levar o samba e o "mar de camisas amarelas" para as ruas do mundo todo.</p>
+                </div>
+                <div class="card">
+                    <h3>Argentina 🇦🇷</h3>
+                    <p>Atual tricampeã mundial. A cultura do futebol lá é quase uma religião, marcada por cantos ininterruptos nos estádios e a eterna devoção a Maradona e Messi.</p>
+                </div>
+                <div class="card">
+                    <h3>Alemanha 🇩🇪</h3>
+                    <p>Uma das seleções mais consistentes da história com 4 títulos. Ficou famosa em 2014 não só pelo futebol, mas pela simpatia ao construir um centro de treinamento na Bahia e interagir com os locais.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Almanaque da Copa - Criado para os apaixonados por futebol.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
